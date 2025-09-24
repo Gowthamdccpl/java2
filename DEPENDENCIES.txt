@@ -1,0 +1,4 @@
+Maven
+Java Development Kit (JDK)
+JUnit (for testing)
+Any additional libraries required for your project
